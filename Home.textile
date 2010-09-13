@@ -1,3 +1,1 @@
-This is a forked repository. Have a look at
-        "dbloete's cucumber-rails wiki":/dbloete/cucumber-rails
-        for more information.
+Please see the "Cucumber":http://wiki.github.com/aslakhellesoy/cucumber/ruby-on-rails wiki
