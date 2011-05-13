@@ -1,1 +1,1 @@
-Please see the "Cucumber":http://wiki.github.com/aslakhellesoy/cucumber/ruby-on-rails wiki
+Please see the "Cucumber":http://wiki.github.com/cucumber/cucumber/ruby-on-rails wiki
